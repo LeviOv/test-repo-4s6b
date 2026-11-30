@@ -2,12 +2,14 @@
 
 ## welkom beste studenten, zet je naam hier maar onder:
 
-###Levi
+## Levi
 |
 |
 |
 |
 |
 V
+## Stefan
 ## emile
+
 
